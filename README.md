@@ -46,6 +46,8 @@ A curated list of free interactive learning tools and interactive explanations.
     > Explanation of linear algebra concepts like vectors and matrices
   - [Interactive Fourier](https://www.jezzamon.com/fourier/)
     > Introduction to Fourier Transformation
+  - [HTML Concept Labs](https://goolw374-arch.github.io/html-concept-labs/)
+    > Single-file interactive HTML experiments for abstract concepts — 8 convex-optimization labs (convex sets, convex functions, gradient descent), open source and offline-ready
 
 # Art
   - [Music Theory Cheat Sheet](https://muted.io/cheat-sheet/)
