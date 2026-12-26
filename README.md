@@ -27,6 +27,8 @@ A curated list of free interactive learning tools and interactive explanations.
 # Electronics
  - [Ultimate Electronis Book](https://ultimateelectronicsbook.com)
    > Electronics Basics with interactive circuit examples
+ - [Sidechair Learn](https://sidechair.io/)
+   > Free learning guides with 3D models you can turn, electronics included
    
 # AI
  - [https://bbycroft.net/llm](https://bbycroft.net/llm)
