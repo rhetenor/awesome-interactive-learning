@@ -34,6 +34,8 @@ A curated list of free interactive learning tools and interactive explanations.
     
  - [https://adamharley.com/nn_vis/cnn/3d.html](https://adamharley.com/nn_vis/cnn/3d.html)
     > 3D Convolutional Neural Network
+ - [https://ai.botstest.com/](https://ai.botstest.com/)
+    > BotsTest AI Lab — Interactive browser 3D robotics & embodied-AI lab (74 robots, 41 tasks, PID/LQR/MPC/ADRC)
 
 # Internet / Web Technologies
  - [TLS fetching](https://subtls.pages.dev/)
